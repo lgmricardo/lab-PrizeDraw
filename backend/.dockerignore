@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+*.db
+data/
+alembic/versions/*.pyc
+.pytest_cache/
+*.egg-info/
+.git/
